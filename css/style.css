@@ -1,0 +1,82 @@
+:root {
+  --bg-primary: #c8472c;
+  --bg-secondary: #58acf4;
+  --font-primary: #412a1e;
+  --sdw-primary: #f8de3c;
+}
+
+.clear-float {
+  clear: both;
+}
+
+body {
+  background-color: var(--bg-primary);
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 18px;
+  line-height: 35px;
+}
+
+h1 {
+  font-size: 80px;
+  margin: 50px;
+  text-align: center;
+  color: var(--font-primary);
+  text-shadow: 2px 2px 2px var(--sdw-primary);
+}
+
+.container {
+  width: 600px;
+  background-color: var(--bg-secondary);
+  margin: auto;
+  padding: 10px;
+  box-shadow: 0 0 3px 3px rgba(254, 254, 254, 0.8);
+  border-radius: 10px;
+}
+
+.container .gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container .gallery li {
+  border: 3px solid var(--sdw-primary);
+  width: 100px;
+  height: 100px;
+  /* overflow: hidden; */
+  float: left;
+  margin-right: 10px;
+  position: relative;
+}
+
+.container .gallery img {
+  width: 100px;
+  height: 100px;
+}
+
+.container .gallery li,
+.container .gallery img,
+.container .gallery li span {
+  border-radius: 50%;
+}
+
+.container .gallery li span {
+  background-color: rgba(248, 222, 60, 0.5);
+  display: block;
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  top: 0;
+  text-align: center;
+  line-height: 100px;
+  color: var(--font-primary);
+  text-shadow: 1px 1px 1px var(--sdw-primary);
+  opacity: 0;
+  transform: scale(0) rotate(0);
+  transition: 0.4s ease-in-out;
+}
+
+.container .gallery li a:hover span {
+  opacity: 1;
+  transform: scale(1) rotate(360deg);
+}
