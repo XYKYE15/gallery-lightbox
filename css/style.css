@@ -49,13 +49,13 @@ h1 {
   position: relative;
 }
 
-.container .gallery img {
+.container .gallery li .tumbs-img {
   width: 100px;
   height: 100px;
 }
 
 .container .gallery li,
-.container .gallery img,
+.container .gallery li .tumbs-img,
 .container .gallery li span {
   border-radius: 50%;
 }
@@ -84,16 +84,32 @@ h1 {
 /* Overlay */
 
 .overlay {
+  width: 0;
+  height: 0;
+  overflow: hidden;
   position: fixed;
   top: 0;
   left: 0;
   background-color: rgba(0, 0, 0, 0);
   z-index: 9999;
-  transition: 0.5s ease-in;
+  transition: 0.4s ease-in;
+  text-align: center;
+  padding: 50px 0;
 }
 
 .overlay:target {
+  width: auto;
+  height: auto;
   bottom: 0;
   right: 0;
-  background-color: rgba(0, 0, 0, 0.6);
+  background-color: rgba(248, 222, 60, 0.5);
 }
+
+.overlay .full-img {
+  width: 400px;
+  max-height: 100%;
+  border: 3px solid var(--sdw-primary);
+  border-radius: 5px;
+}
+
+
