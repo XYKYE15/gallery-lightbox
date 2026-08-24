@@ -92,7 +92,7 @@ h1 {
   left: 0;
   background-color: rgba(0, 0, 0, 0);
   z-index: 9999;
-  transition: 0.4s ease-in;
+  transition: .5s ease-in;
   text-align: center;
   padding: 50px 0;
 }
@@ -102,7 +102,7 @@ h1 {
   height: auto;
   bottom: 0;
   right: 0;
-  background-color: rgba(248, 222, 60, 0.5);
+  background-color: rgba(248, 222, 60, 0.7);
 }
 
 .overlay .full-img {
@@ -112,4 +112,17 @@ h1 {
   border-radius: 5px;
 }
 
+.overlay:target .full-img {
+  animation: zoomAndFade 1s;
+}
 
+/* Animasi */
+@keyframes zoomAndFade {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  } 100% {
+    transform: scale(1);
+    opacity: 1;
+}
+}
