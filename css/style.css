@@ -105,8 +105,24 @@ h1 {
   background-color: rgba(248, 222, 60, 0.7);
 }
 
+.overlay .close {
+  position: absolute;
+  bottom: 2%;
+  left: 48%;
+  text-decoration: none;
+  color: var(--font-primary);
+}
+
+.overlay .close:hover {
+  color: #7e5139;
+}
+
+.overlay:target .close {
+  animation: zoomAndFade 1s;
+}
+
 .overlay .full-img {
-  width: 400px;
+  width: 330px;
   max-height: 100%;
   border: 3px solid var(--sdw-primary);
   border-radius: 5px;
@@ -115,6 +131,7 @@ h1 {
 .overlay:target .full-img {
   animation: zoomAndFade 1s;
 }
+
 
 /* Animasi */
 @keyframes zoomAndFade {
